@@ -150,7 +150,7 @@ test('the manifest names the platform, and every file it names ships', () => {
   assert.deepStrictEqual(names, ['docker-compose.taiga.yaml', 'taiga-gateway.conf', 'taiga-site.py', 'taiga-serve.sh', 'taiga-proxy.conf', 'site.feature']);
   assert.deepStrictEqual(manifest.features, ['features/taiga.feature', 'features/taiga-runtimes.feature']);
   assert.strictEqual(manifest.featuresSite, 'cmd-taiga-project.sh ci-taiga --install --add-users --sample-content --runtime docker', 'CI builds a site on Docker Compose for the features');
-  assert.deepStrictEqual(pkg.dependencies, { '@webship.co/workspace-tracker': '^1.0.2' });
+  assert.deepStrictEqual(pkg.dependencies, { '@webship.co/workspace-tracker': '^1.0.3' });
   assert.ok(manifest.summary.length <= 110, 'the catalogue line shows at most 110 characters');
 });
 
