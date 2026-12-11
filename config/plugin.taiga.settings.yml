@@ -31,3 +31,8 @@ allow_web: false
 comments_from: members
 # A user story from outside the project (made, or last edited, by someone whose role may not change user stories, or someone the project does not have): analyze (work it only after a confirmation that names its author) or refuse.
 outsider_items: analyze
+# What one item and several are called in the dashboard, instead of the provider's words: one string,
+# or one per language, item: { en: request, ar: "طلب" }. Empty keeps the provider's.
+labels:
+  item: ""
+  items: ""

@@ -58,3 +58,14 @@ outsider_items:
   options:
     analyze: "Analyze only, unless confirmed by name (default)"
     refuse: "Analyze only"
+labels:
+  label: What the items are called
+  info: The words for one item and several, instead of the provider's, in each language if you like.
+labels.item:
+  label: One item
+  info: What one item is called in the dashboard, e.g. request. Empty keeps the provider's word.
+  languages: true
+labels.items:
+  label: Several items
+  info: What several are called, e.g. requests.
+  languages: true
