@@ -357,3 +357,11 @@ site as it found it.
 ISC (see `LICENSE`). Taiga's back end, events and protected media are MPL-2.0, and its front end AGPL-3.0: the plugin
 runs Taiga's own images, and nginx's, RabbitMQ's and PostgreSQL's, and carries none of their code. Its gateway's routes
 follow the reference setup's, written anew.
+
+## Languages
+
+The strings this plugin draws are in `i18n/en.json`, written from the sources by the core's extractor, and translated in `i18n/ar.json`, which the manifest's `translations` ships. On a dashboard drawn in Arabic the plugin's menus, pages and settings labels are in Arabic; an older dashboard shows the English text.
+
+After changing a text a person reads, run `WORKSPACE_APP=<core>/core/workspace-app npm run i18n` and add its translation to each catalog: `npm test` fails on a string that is not in the catalogs.
+
+The words for its items can be the owner's: `labels` (`item`, `items`) in its settings, each one string or one per language (`item: { en: request, ar: … }`); empty keeps the provider's words.

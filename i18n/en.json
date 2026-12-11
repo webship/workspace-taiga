@@ -1,0 +1,16 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, or with `--runtime docker`, `podman` or `kubernetes` at the address the runtime gives it (the build says it).",
+  "\"` runs one of Taiga's own management commands in its back end's container; `--sample-content` adds the sample content later, `--tidy` removes the user stories, tasks, sprints and comments a stopped test run left (\"Webship test …\"), `--add-users` and `--cancel-users` manage the default accounts (cancelling removes their application tokens too),",
+  "), or authorise the application again on Taiga's screen",
+  "` points the dashboard's Taiga at the site as that account (a new application token in the plugin's settings, never shown).",
+  "` sets up webship-js with the Taiga step pack; `--run` runs the suite.",
+  "`--run \"",
+  "`bash cmd-taiga-project.sh",
+  "`bash cmd-tools-taiga-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "and `--connect",
+  "on the project's own PostgreSQL 12 (Taiga needs PostgreSQL), on DDEV at https://",
+  "Taiga",
+  "TAIGA"
+]
