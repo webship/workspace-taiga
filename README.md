@@ -352,6 +352,10 @@ site as it found it.
 | Prompt | `taiga-build-and-test` | Build a site and prove it with its first feature |
 | Prompt | `taiga-issue-to-branch` | Work a user story on a branch |
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC (see `LICENSE`). Taiga's back end, events and protected media are MPL-2.0, and its front end AGPL-3.0: the plugin
