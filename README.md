@@ -1,5 +1,9 @@
 # @webship.co/workspace-taiga
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-taiga) · [GitHub](https://github.com/webship/workspace-taiga) · [Issues](https://github.com/webship/workspace-taiga/issues) · [Releases](https://github.com/webship/workspace-taiga/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/taiga) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Taiga, the open-source agile project management platform, for the [Webship Workspace](https://github.com/webship/workspace),
 a container-based workspace (DDEV by default). The plugin brings:
 
@@ -29,6 +33,8 @@ bash core/scripts/plugins.sh --activate taiga --with-needs
 bash core/scripts/plugins.sh --install taiga --with-needs
 bash core/scripts/plugins.sh --configure taiga
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require taiga --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## What it needs
 
@@ -355,6 +361,19 @@ site as it found it.
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Taiga (the build makes them with its own tools).
+
+| User | Role in Taiga | What they can do |
+| --- | --- | --- |
+| `owner` | role Product Owner (project admin) | Project settings, backlog, members |
+| `member` | role Back | Works user stories and tasks |
+| `reader` | custom view-only role | Reads only |
+| `stranger` | (no membership) | Refused the project |
+
+Roles as Taiga documents them: https://github.com/taigaio/taiga-back/blob/main/taiga/projects/fixtures/initial_project_templates.json
 
 ## License
 
